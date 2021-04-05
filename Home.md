@@ -6,7 +6,7 @@ Welcome to the Dot Shield wiki. This contains a more detailed explanation of the
         * [`sites`](TODO)
         * [`rust`](TODO)
         * [`lib`](TODO)
-        * [`constants`](TODO)
+        * [`constants`](https://github.com/dothq-extensions/adblock/wiki/Structure:-backend-constants)
     * [`constants`](TODO)
     * `backend`:
         * [`constants`](TODO)
