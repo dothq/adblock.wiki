@@ -5,7 +5,7 @@ Welcome to the Dot Shield wiki. This contains a more detailed explanation of the
         * [Script files](TODO)
         * [`sites`](TODO)
         * [`rust`](TODO)
-        * [`lib`](TODO)
+        * [`lib`](https://github.com/dothq-extensions/adblock/wiki/Structure:-backend-lib)
         * [`constants`](https://github.com/dothq-extensions/adblock/wiki/Structure:-backend-constants)
     * [`constants`](TODO)
     * `backend`:
